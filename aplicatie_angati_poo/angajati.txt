@@ -1,0 +1,3 @@
+Ion Popescu,10000,CEO,Management
+Ana Maria,5000,Programator,IT
+George Vasile,4000,Tester,QA

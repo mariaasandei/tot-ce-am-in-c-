@@ -1,0 +1,77 @@
+﻿  main.cpp
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,29): error C2259: 'Angajat': cannot instantiate abstract class
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Angajat.h(16,7):
+      see declaration of 'Angajat'
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,29):
+      due to following members:
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,29):
+      'void Angajat::afisare(void) const': is abstract
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Angajat.h(29,18):
+      see declaration of 'Angajat::afisare'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,36): error C2259: 'Angajat': cannot instantiate abstract class
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Angajat.h(16,7):
+      see declaration of 'Angajat'
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,36):
+      due to following members:
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,36):
+      'void Angajat::afisare(void) const': is abstract
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Angajat.h(29,18):
+      see declaration of 'Angajat::afisare'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,36): error C2661: 'Angajat::Angajat': no overloaded function takes 4 arguments
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(11,36):
+      while trying to match the argument list '(const char [8], int, const char [8], const char [3])'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(12,29): error C2259: 'Angajat': cannot instantiate abstract class
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Angajat.h(16,7):
+      see declaration of 'Angajat'
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(12,29):
+      due to following members:
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(12,29):
+      'void Angajat::afisare(void) const': is abstract
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Angajat.h(29,18):
+      see declaration of 'Angajat::afisare'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(12,36): error C2661: 'Angajat::Angajat': no overloaded function takes 4 arguments
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(12,36):
+      while trying to match the argument list '(const char [10], int, const char [10], const char [10])'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,23): error C2259: 'Task': cannot instantiate abstract class
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Task.h(8,7):
+      see declaration of 'Task'
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,23):
+      due to following members:
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,23):
+      'void Task::afisare(void) const': is abstract
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Task.h(19,18):
+      see declaration of 'Task::afisare'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,27): error C2259: 'Task': cannot instantiate abstract class
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Task.h(8,7):
+      see declaration of 'Task'
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,27):
+      due to following members:
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,27):
+      'void Task::afisare(void) const': is abstract
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Task.h(19,18):
+      see declaration of 'Task::afisare'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,27): error C2661: 'Task::Task': no overloaded function takes 3 arguments
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(31,27):
+      while trying to match the argument list '(const char [15], const char [11], int)'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(32,23): error C2259: 'Task': cannot instantiate abstract class
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Task.h(8,7):
+      see declaration of 'Task'
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(32,23):
+      due to following members:
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(32,23):
+      'void Task::afisare(void) const': is abstract
+      C:\Users\40743\source\repos\aplicatie_angati_poo\Task.h(19,18):
+      see declaration of 'Task::afisare'
+  
+C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(32,27): error C2661: 'Task::Task': no overloaded function takes 3 arguments
+      C:\Users\40743\source\repos\aplicatie_angati_poo\main.cpp(32,27):
+      while trying to match the argument list '(const char [19], const char [11], int)'
+  
